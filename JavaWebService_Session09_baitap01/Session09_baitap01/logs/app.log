@@ -1,0 +1,14 @@
+2026-05-25 23:00:09 [restartedMain] INFO  o.e.s.Session09Baitap01Application - Starting Session09Baitap01Application using Java 21.0.7 with PID 13960 (C:\Users\DoKhacQuyen\Documents\JavaService\Session09\Session09_baitap01\build\classes\java\main started by DoKhacQuyen in C:\Users\DoKhacQuyen\Documents\JavaService\Session09\Session09_baitap01)
+2026-05-25 23:00:09 [restartedMain] INFO  o.e.s.Session09Baitap01Application - No active profile set, falling back to 1 default profile: "default"
+2026-05-25 23:00:09 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-25 23:00:09 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-25 23:00:10 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-05-25 23:00:10 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-25 23:00:10 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-05-25 23:00:10 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25 23:00:10 [restartedMain] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1002 ms
+2026-05-25 23:00:11 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-05-25 23:00:11 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-05-25 23:00:11 [restartedMain] INFO  o.e.s.Session09Baitap01Application - Started Session09Baitap01Application in 1.987 seconds (process running for 3.146)
+2026-05-25 23:00:22 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25 23:00:22 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
